@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A4 print: Refresher &middot; Problem set 4 &middot; Systems of equations and inequalities</title>
+<link rel="stylesheet" href="print.css">
+</head>
+<body>
+<div class="wrap">
+
+
+  <p class="eyebrow">Problem set 4 &middot; Systems of equations and inequalities &middot; Refresher</p>
+  <h1>Systems: the ideas you need</h1>
+  <p style="margin-top:10px">Read this page before you try the problems. Each section explains one idea, shows a short example, and ends with a quick question to check yourself. Try the question on paper, then open the answer.</p>
+
+  <table>
+    <tr><th>Idea</th><th>Used in problems</th></tr>
+    <tr><td>1 &middot; Lines in the form y = mx + b</td><td>1, 2, 6</td></tr>
+    <tr><td>2 &middot; What a solution to a system is</td><td>1, 3</td></tr>
+    <tr><td>3 &middot; Solving by substitution</td><td>1, 3</td></tr>
+    <tr><td>4 &middot; Solving by elimination</td><td>4</td></tr>
+    <tr><td>5 &middot; One solution, none or infinitely many</td><td>2</td></tr>
+    <tr><td>6 &middot; Writing a system from a story</td><td>3, 7</td></tr>
+    <tr><td>7 &middot; Graphing an inequality</td><td>5, 6</td></tr>
+    <tr><td>8 &middot; Systems of inequalities</td><td>5, 7</td></tr>
+  </table>
+
+  <h2>1 &middot; Lines in the form y = mx + b</h2>
+  <div class="card">
+    <div class="card-head"><span class="card-num">R1</span><span class="card-title">Slope and y-intercept</span></div>
+    <p>In <strong>y = mx + b</strong>, the number m is the <strong>slope</strong>: how much y goes up when x goes up by 1. The number b is the <strong>y-intercept</strong>: where the line crosses the y-axis.</p>
+    <div class="math">y = 2x &minus; 1
+slope 2:          right 1, up 2
+y-intercept &minus;1:   the line crosses the y-axis at (0, &minus;1)</div>
+    <p>To get an equation into this form, get y by itself. Do the same thing to both sides.</p>
+    <div class="math">2x + y = 7
+     y = &minus;2x + 7        subtract 2x from both sides</div>
+    <div class="card-tip">A negative slope means the line goes down from left to right. Keep the sign with the slope: in y = &minus;2x + 7 the slope is &minus;2.</div>
+  </div>
+  <p><strong>Check yourself:</strong> what are the slope and the y-intercept of y = &minus;3x + 5?</p>
+  <p><strong>Answer:</strong></p>
+  <p>The slope is &minus;3 and the y-intercept is 5, so the line crosses the y-axis at (0, 5).</p>
+
+  <h2>2 &middot; What a solution to a system is</h2>
+  <div class="card">
+    <div class="card-head"><span class="card-num">R2</span><span class="card-title">A point on both lines</span></div>
+    <p>A <strong>system</strong> is two equations together. Its <strong>solution</strong> is an ordered pair (x, y) that makes <strong>both</strong> equations true. On a graph, it is the point where the two lines cross.</p>
+    <div class="math">y = x + 1  and  x + y = 5
+(2, 3):   3 = 2 + 1  true     2 + 3 = 5  true     a solution
+(1, 2):   2 = 1 + 1  true     1 + 2 = 3, not 5    not a solution</div>
+    <div class="card-tip">The pair is always written (x, y): x first, then y.</div>
+  </div>
+  <p><strong>Check yourself:</strong> is (1, 9) a solution to y = 2x + 1 and x + y = 10?</p>
+  <p><strong>Answer:</strong></p>
+  <p>No. It works in x + y = 10, because 1 + 9 = 10. But 2 &times; 1 + 1 = 3, not 9, so it fails y = 2x + 1.</p>
+
+  <h2>3 &middot; Solving by substitution</h2>
+  <div class="card">
+    <div class="card-head"><span class="card-num">R3</span><span class="card-title">Swap y for what it equals</span></div>
+    <p>If one equation says &ldquo;y = something&rdquo;, put that something in place of y in the other equation. Now there is only x, so you can solve. Then put x back in to find y.</p>
+    <div class="math">y = 2x  and  x + y = 12
+x + 2x = 12
+    3x = 12   &rarr;   x = 4
+     y = 2 &times; 4 = 8          solution (4, 8)</div>
+    <div class="card-tip">Put brackets around what you substitute, like x + (3x &minus; 4). It keeps the signs right.</div>
+  </div>
+  <p><strong>Check yourself:</strong> solve y = x &minus; 2 and 3x + y = 10.</p>
+  <p><strong>Answer:</strong></p>
+  <div class="math">3x + (x &minus; 2) = 10
+4x &minus; 2 = 10
+4x = 12   &rarr;   x = 3
+y = 3 &minus; 2 = 1             solution (3, 1)</div>
+
+  <h2>4 &middot; Solving by elimination</h2>
+  <div class="card">
+    <div class="card-head"><span class="card-num">R4</span><span class="card-title">Add or subtract whole equations</span></div>
+    <p>You can add two equations, or subtract one from the other, and the result is still true. Pick the one that makes x or y disappear.</p>
+    <div class="math">  x + y = 10
++ x &minus; y = 4
+  2x    = 14   &rarr;   x = 7,  then y = 10 &minus; 7 = 3</div>
+    <p>If nothing cancels yet, first multiply a <strong>whole</strong> equation, both sides, by a number.</p>
+    <div class="math">2x + y = 7   and   x + 3y = 11
+multiply the second by 2:     2x + 6y = 22
+subtract:   (2x + y) &minus; (2x + 6y) = 7 &minus; 22
+            &minus;5y = &minus;15   &rarr;   y = 3,  then x = 2</div>
+    <div class="card-tip">When you subtract, subtract every term. y &minus; 6y = &minus;5y, and subtracting a negative is adding: 2y &minus; (&minus;9y) = 11y.</div>
+  </div>
+  <p><strong>Check yourself:</strong> solve 3x + y = 9 and x &minus; y = &minus;1 by elimination.</p>
+  <p><strong>Answer:</strong></p>
+  <div class="math">add the equations:   4x = 8   &rarr;   x = 2
+3 &times; 2 + y = 9      &rarr;   y = 3        solution (2, 3)</div>
+
+  <h2>5 &middot; One solution, none or infinitely many</h2>
+  <div class="card">
+    <div class="card-head"><span class="card-num">R5</span><span class="card-title">Look at the slopes first</span></div>
+    <p>Write both equations as y = mx + b and compare.</p>
+    <table>
+      <tr><th>slopes</th><th>y-intercepts</th><th>the lines</th><th>solutions</th></tr>
+      <tr><td>different</td><td>any</td><td>cross once</td><td>exactly one</td></tr>
+      <tr><td>same</td><td>different</td><td>parallel</td><td>none</td></tr>
+      <tr><td>same</td><td>same</td><td>the same line</td><td>infinitely many</td></tr>
+    </table>
+    <div class="card-tip">Multiplying an equation by a number changes how it looks but not its line. 2y = 4x + 2 is the same line as y = 2x + 1.</div>
+  </div>
+  <p><strong>Check yourself:</strong> how many solutions does each system have? (1) y = 4x + 1 and 2y = 8x + 2. (2) y = 4x + 1 and y = 4x &minus; 3.</p>
+  <p><strong>Answer:</strong></p>
+  <p>(1) Infinitely many: divide 2y = 8x + 2 by 2 and you get y = 4x + 1, the same line. (2) None: the slopes are both 4 but the y-intercepts differ, so the lines are parallel.</p>
+
+  <h2>6 &middot; Writing a system from a story</h2>
+  <div class="card">
+    <div class="card-head"><span class="card-num">R6</span><span class="card-title">One equation for each total</span></div>
+    <p>Give each unknown a letter. Then find the two totals in the story and write one equation for each. Each term is (amount for one) &times; (how many).</p>
+    <div class="math">Adult tickets cost $8 and child tickets $5.
+30 tickets were sold for $195.  a = adult, c = child
+
+count:  a + c = 30
+money:  8a + 5c = 195
+solve:  8a + 5(30 &minus; a) = 195  &rarr;  3a + 150 = 195  &rarr;  a = 15, c = 15</div>
+    <div class="card-tip">Say what the answer means in words, with units: &ldquo;15 adult tickets and 15 child tickets&rdquo;.</div>
+  </div>
+  <p><strong>Check yourself:</strong> pens cost $2 and notebooks cost $3. Sam buys 10 items for $24. Write a system and solve it.</p>
+  <p><strong>Answer:</strong></p>
+  <div class="math">p + n = 10   and   2p + 3n = 24
+2(10 &minus; n) + 3n = 24  &rarr;  20 + n = 24  &rarr;  n = 4,  p = 6
+Sam buys 6 pens and 4 notebooks.</div>
+
+  <h2>7 &middot; Graphing an inequality</h2>
+  <div class="card">
+    <div class="card-head"><span class="card-num">R7</span><span class="card-title">The sign tells you the line and the side</span></div>
+    <p>First get y by itself. Then draw the boundary line y = mx + b and read the sign.</p>
+    <table>
+      <tr><th>sign</th><th>line</th><th>shade</th></tr>
+      <tr><td>y &gt;</td><td>dashed</td><td>above</td></tr>
+      <tr><td>y &ge;</td><td>solid</td><td>above</td></tr>
+      <tr><td>y &lt;</td><td>dashed</td><td>below</td></tr>
+      <tr><td>y &le;</td><td>solid</td><td>below</td></tr>
+    </table>
+    <p>A solid line means points on the line count. A dashed line means they do not.</p>
+    <div class="card-tip">Multiplying or dividing both sides by a negative number <strong>flips</strong> the sign: &lt; becomes &gt; and &le; becomes &ge;.</div>
+  </div>
+  <p><strong>Check yourself:</strong> rewrite &minus;2x + y &gt; 1 and 4x &minus; 2y &ge; 6 with y by itself. Say the line and the side for each.</p>
+  <p><strong>Answer:</strong></p>
+  <div class="math">&minus;2x + y &gt; 1    &rarr;   y &gt; 2x + 1          dashed, shade above
+4x &minus; 2y &ge; 6    &rarr;   &minus;2y &ge; &minus;4x + 6
+                  &rarr;   y &le; 2x &minus; 3          divide by &minus;2, flip: solid, shade below</div>
+
+  <h2>8 &middot; Systems of inequalities</h2>
+  <div class="card">
+    <div class="card-head"><span class="card-num">R8</span><span class="card-title">The overlap, and words into signs</span></div>
+    <p>The solution to a system of inequalities is the region where the shading of <strong>both</strong> overlaps. To check a point, put it into both inequalities. It must make both true.</p>
+    <table>
+      <tr><th>words</th><th>sign</th></tr>
+      <tr><td>at most, up to, no more than</td><td>&le;</td></tr>
+      <tr><td>at least, no less than</td><td>&ge;</td></tr>
+      <tr><td>more than</td><td>&gt;</td></tr>
+      <tr><td>less than, fewer than</td><td>&lt;</td></tr>
+    </table>
+    <div class="card-tip">In a story, each condition gives one inequality. Counts of things cannot be negative, so x &ge; 0 and y &ge; 0 as well.</div>
+  </div>
+  <p><strong>Check yourself:</strong> is (0, 0) a solution to y &le; x + 3 and y &gt; &minus;2x + 1?</p>
+  <p><strong>Answer:</strong></p>
+  <p>No. 0 &le; 3 is true, but 0 &gt; 1 is false. A solution has to make both true.</p>
+
+
+</div>
+</body>
+</html>

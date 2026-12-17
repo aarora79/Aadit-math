@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problem 3 &middot; Boxes of muffins</title>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="pager">
+    <a class="home" href="index.html">All cards</a>
+    <a href="refresher.html">Refresher</a>
+    <a href="01-solve-a-system.html">1 &middot; Solve a system</a>
+    <a href="02-number-of-solutions.html">2 &middot; How many solutions</a>
+    <a class="here" href="03-write-a-system.html">3 &middot; Write a system</a>
+    <a href="04-find-the-mistake.html">4 &middot; Find the mistake</a>
+    <a href="05-test-points.html">5 &middot; Test points</a>
+    <a href="06-match-the-graph.html">6 &middot; Match the graph</a>
+    <a href="07-inequality-word-problem.html">7 &middot; Word problem</a>
+  </nav>
+
+  <p class="eyebrow">Problem 3 &middot; Write a system</p>
+  <h1>Boxes of muffins</h1>
+
+  <div class="problem">
+    <strong>The question</strong>
+    A bakery sells boxes of 6 muffins for $9 and boxes of 12 muffins for $15. The baker has 228 muffins to pack in these boxes and hopes to make $300 by selling all of them. Use x for the number of 6-muffin boxes. Use y for the number of 12-muffin boxes.
+    <ol type="a" class="parts">
+      <li>Write a system of equations for this situation.</li>
+      <li>Solve the system. Show your work.</li>
+      <li>Explain what your solution means in this situation.</li>
+    </ol>
+  </div>
+
+  <details class="reveal">
+  <summary>Hint 1</summary>
+  <div class="card">
+    <div class="card-head"><span class="card-num">03</span><span class="card-title">One equation for each total</span></div>
+    <p>A word problem with two unknowns usually gives two totals, like a total count and a total cost. Write one equation for each total. Each term is (amount for one) &times; (how many).</p>
+    <table><tr><th></th><th>6-box</th><th>12-box</th><th>total</th></tr><tr><td>muffins</td><td>6x</td><td>12y</td><td>228</td></tr><tr><td>dollars</td><td>9x</td><td>15y</td><td>300</td></tr></table>
+    <div class="card-tip">Keep each equation in one unit: all muffins, or all dollars. Never mix the two in one equation.</div>
+  </div>
+  </details>
+
+  <details class="reveal">
+  <summary>Hint 2</summary>
+  <p>Muffins: 6x + 12y = 228. Dollars: 9x + 15y = 300. Divide the muffin equation by 6 to make it simpler, then use substitution.</p>
+  </details>
+
+  <details class="reveal">
+  <summary>Step-by-step solution</summary>
+  <h2>Step by step</h2>
+  <ol class="steps">
+
+    <li>
+      <h3>Part a: the muffin total</h3>
+      <p>Each 6-box holds 6 muffins and each 12-box holds 12. All 228 muffins get packed.</p>
+      <div class="math">6x + 12y = 228</div>
+    </li>
+
+    <li>
+      <h3>Part a: the money total</h3>
+      <p>Each 6-box sells for $9 and each 12-box for $15. The total is $300.</p>
+      <div class="math">9x + 15y = 300</div>
+    </li>
+
+    <li>
+      <h3>Part b: simplify the muffin equation</h3>
+      <p>Every number in 6x + 12y = 228 divides by 6. Then get x by itself.</p>
+      <div class="math">x + 2y = 38
+x = 38 &minus; 2y</div>
+    </li>
+
+    <li>
+      <h3>Substitute into the money equation</h3>
+      <div class="math">9(38 &minus; 2y) + 15y = 300
+342 &minus; 18y + 15y = 300
+342 &minus; 3y = 300
+&minus;3y = &minus;42
+y = 14</div>
+    </li>
+
+    <li>
+      <h3>Find x</h3>
+      <div class="math">x = 38 &minus; 2 &times; 14 = 38 &minus; 28 = 10</div>
+    </li>
+
+    <li>
+      <h3>Check both totals</h3>
+      <div class="math">muffins:  6 &times; 10 + 12 &times; 14 = 60 + 168 = 228    true
+dollars:  9 &times; 10 + 15 &times; 14 = 90 + 210 = 300    true</div>
+    </li>
+
+    <li>
+      <h3>Part c: say what it means</h3>
+      <p>The solution (10, 14) means the baker sells 10 boxes of 6 muffins and 14 boxes of 12 muffins. That packs all 228 muffins and makes exactly $300.</p>
+    </li>
+
+  </ol>
+
+  <div class="answer">a: 6x + 12y = 228 and 9x + 15y = 300<br>b: (10, 14)<br>c: 10 boxes of 6 muffins and 14 boxes of 12 muffins use all 228 muffins and make $300.</div>
+
+  <div class="watch">
+    <p><strong>How to spot this type:</strong> two kinds of things and two totals. Write one equation per total. In part c, name both numbers with what they count. &ldquo;10 and 14&rdquo; alone is not an explanation.</p>
+  </div>
+  </details>
+
+  <div class="prevnext">
+    <a href="02-number-of-solutions.html">&larr; 2 &middot; How many solutions</a>
+    <a href="04-find-the-mistake.html">4 &middot; Find the mistake &rarr;</a>
+  </div>
+
+</div>
+</body>
+</html>

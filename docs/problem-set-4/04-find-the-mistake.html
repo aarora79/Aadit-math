@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Problem 4 &middot; Priya's elimination</title>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<div class="wrap">
+
+  <nav class="pager">
+    <a class="home" href="index.html">All cards</a>
+    <a href="refresher.html">Refresher</a>
+    <a href="01-solve-a-system.html">1 &middot; Solve a system</a>
+    <a href="02-number-of-solutions.html">2 &middot; How many solutions</a>
+    <a href="03-write-a-system.html">3 &middot; Write a system</a>
+    <a class="here" href="04-find-the-mistake.html">4 &middot; Find the mistake</a>
+    <a href="05-test-points.html">5 &middot; Test points</a>
+    <a href="06-match-the-graph.html">6 &middot; Match the graph</a>
+    <a href="07-inequality-word-problem.html">7 &middot; Word problem</a>
+  </nav>
+
+  <p class="eyebrow">Problem 4 &middot; Find the mistake</p>
+  <h1>Priya's elimination</h1>
+
+  <div class="problem">
+    <strong>The question</strong>
+    Priya made a mistake as she started to solve this system of equations:
+    <div class="math">3x + 2y = 16
+x &minus; 3y = &minus;2
+
+Priya's work:
+3x + 2y = 16
+3(x &minus; 3y = &minus;2)
+3x &minus; 9y = &minus;6
+subtract:   &minus;7y = 10</div>
+    <ol type="a" class="parts">
+      <li>Show or explain why Priya's work is incorrect.</li>
+      <li>Describe one thing that Priya did correctly.</li>
+      <li>Solve the system of equations. Write the solution as an ordered pair.</li>
+    </ol>
+  </div>
+
+  <details class="reveal">
+  <summary>Hint 1</summary>
+  <div class="card">
+    <div class="card-head"><span class="card-num">04</span><span class="card-title">Subtract every term, signs and all</span></div>
+    <p>In <strong>elimination</strong> you multiply one equation so that x (or y) matches, then add or subtract the <strong>whole</strong> equations. When you subtract, subtract every term on both sides. Subtracting a negative is the same as adding.</p>
+    <div class="math">  5x + 2y = 9
+&minus; (5x &minus; 3y = 4)
+        5y = 5
+
+2y &minus; (&minus;3y) = 5y  and  9 &minus; 4 = 5</div>
+    <div class="card-tip">Write the subtraction with brackets, like 2y &minus; (&minus;9y). Then change &minus; (&minus;) into +.</div>
+  </div>
+  </details>
+
+  <details class="reveal">
+  <summary>Hint 2</summary>
+  <p>Priya's first steps are fine. Look at the y terms: what is 2y &minus; (&minus;9y)? And the numbers: what is 16 &minus; (&minus;6)?</p>
+  </details>
+
+  <details class="reveal">
+  <summary>Step-by-step solution</summary>
+  <h2>Step by step</h2>
+  <ol class="steps">
+
+    <li>
+      <h3>Part b: what Priya did right</h3>
+      <p>She multiplied the whole second equation by 3, both sides, so x became 3x in both equations. That sets up elimination.</p>
+      <div class="math">3(x &minus; 3y) = 3(&minus;2)
+3x &minus; 9y = &minus;6</div>
+    </li>
+
+    <li>
+      <h3>Part a: where it went wrong</h3>
+      <p>Subtracting the second equation from the first means subtracting every term. She treated &minus;9y as 9y and &minus;6 as 6.</p>
+      <div class="math">y terms:   2y &minus; (&minus;9y) = 2y + 9y = 11y     (not &minus;7y)
+numbers:   16 &minus; (&minus;6) = 16 + 6 = 22       (not 10)</div>
+    </li>
+
+    <li>
+      <h3>Part c: subtract correctly</h3>
+      <div class="math">  3x + 2y = 16
+&minus; (3x &minus; 9y = &minus;6)
+        11y = 22
+          y = 2</div>
+    </li>
+
+    <li>
+      <h3>Find x</h3>
+      <p>Put y = 2 into the simpler equation, x &minus; 3y = &minus;2.</p>
+      <div class="math">x &minus; 3 &times; 2 = &minus;2
+x &minus; 6 = &minus;2
+x = 4</div>
+    </li>
+
+    <li>
+      <h3>Check in both equations</h3>
+      <div class="math">3x + 2y = 16:   3 &times; 4 + 2 &times; 2 = 12 + 4 = 16     true
+x &minus; 3y = &minus;2:    4 &minus; 3 &times; 2 = 4 &minus; 6 = &minus;2         true</div>
+    </li>
+
+  </ol>
+
+  <div class="answer">a: 2y &minus; (&minus;9y) is 11y, not &minus;7y, and 16 &minus; (&minus;6) is 22, not 10. She lost the minus signs when she subtracted.<br>b: She multiplied the whole second equation, both sides, by 3.<br>c: (4, 2)</div>
+
+  <div class="watch">
+    <p><strong>How to spot this type:</strong> &ldquo;find the mistake&rdquo; in someone's work. Redo each step yourself and compare. In elimination the mistake is almost always a sign when subtracting. Brackets around the subtracted equation prevent it.</p>
+  </div>
+  </details>
+
+  <div class="prevnext">
+    <a href="03-write-a-system.html">&larr; 3 &middot; Write a system</a>
+    <a href="05-test-points.html">5 &middot; Test points &rarr;</a>
+  </div>
+
+</div>
+</body>
+</html>

@@ -39,6 +39,7 @@ This is a static study site for a middle-school MATHCOUNTS student. GitHub Pages
    ```
 
    Fix any `src="images/..."` paths in `print/` to `../images/...`. Then write `print/cards.html` (all cards on one sheet) and `print/index.html`.
+   For a set built from a worksheet or test with parts a, b and c, also write `print/worksheet.html`: every question with its parts and an empty box under each part to write in, and no hints, cards or answers. Put each question on its own A4 page, and check the page count by printing to PDF. Link it from `index.html` and `print/index.html`.
 6. Add a card for the new set to `docs/index.html`.
 7. Add one new practice question per problem to the question bank (below).
 
